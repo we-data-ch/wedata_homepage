@@ -15,9 +15,9 @@ image: cover.jpg
 
 ## Let's start using projects right now!
 
-Hello budding data scientist! Welcome to another thrilling journey in the enigmatic world of coding. Today, we're here to chat about a topic so fascinating that it might just outshine your grandmother's knitting saga. It's the "Project" feature in RStudio. Yes, you heard it right - it's time to unravel the secret weapon that will catapult you to new heights in your R journey.
+Hello budding data scientist! Today we're chatting about a topic so fascinating it might just outshine your grandmother's knitting saga: the "Project" feature in RStudio. Yes, really. It's the most underused feature in RStudio, and the one that will improve your daily R life the most.
 
-Before we embark, let's clarify something. What's RStudio, you ask? RStudio is an integrated development environment (IDE) for R, a programming language for statistical computing and graphics. If R is a car, then RStudio is the fancy garage where you improve it up and give it a good polish. But hey, even in the best garages, there are tools that are underused -- and 'projects' is the underappreciated power drill that's gathering dust in the corner.
+First, a quick clarification. What's RStudio, you ask? RStudio is an integrated development environment (IDE) for R, a programming language for statistical computing and graphics. If R is a car, then RStudio is the fancy garage where you improve it up and give it a good polish. But hey, even in the best garages, there are tools that are underused -- and 'projects' is the underappreciated power drill that's gathering dust in the corner.
 
 ## What are projects in RStudio?
 
@@ -25,11 +25,11 @@ Imagine having a room so messy, you can't tell the difference between your cat a
 
 So, in RStudio, a Project is essentially a way to keep all relevant files and specific settings in a single place. Every time you open a Project, RStudio knows exactly where it is, it gets its bearings, and has the sense not to look for your datasets in your downloads or image folder.
 
-projects are like trusty sidekicks in the world of programming. They keep our work organized and shielded from the chaos of the digital universe. Just like RStudio's Rproject, other editors have their own quirky projects. Visual Studio has projects, Sublime Text has projects, and even your grandma's ancient text editor might have a project feature. projects are like clean bubbles for our code, ensuring it remains unperturbed by the messy dance of files on our computers.
+RStudio is not the only editor with projects. Visual Studio has them, Sublime Text has them, and even your grandma's ancient text editor might have one. Projects are clean bubbles for your code: they keep the mess of your file system outside.
 
 **Note: stop making excuses**
 
-Listen up, fellow statisticians! Just because you're more into numbers than code doesn't mean you get a free pass on staying desorganized. When you're knee-deep in dissertations or buried under a pile of homework, you don't scatter your papers haphazardly around the room, do you? No way! You keep everything in one place, separated from the rest of the chaos. It's like having a binder for each subject and dividers for each assignment---clear, simple, and organized. projects are no different, my friends! They're like those fancy binders, but for your digital life. They corral all your code, data, and documentation into one neat little package, shielding it from the tumultuous whirlwind of your computer's file system.
+Listen up, fellow statisticians! Just because you're more into numbers than code doesn't mean you get a free pass on staying desorganized. When you're knee-deep in dissertations or buried under a pile of homework, you don't scatter your papers haphazardly around the room, do you? No way! You keep everything in one place, separated from the rest of the chaos. It's like having a binder for each subject and dividers for each assignment: clear, simple, and organized. projects are no different, my friends! They're like those fancy binders, but for your digital life. They corral all your code, data, and documentation into one neat little package, shielding it from the tumultuous whirlwind of your computer's file system.
 
 ## Why should you use them?
 
@@ -49,17 +49,17 @@ Let's say you're juggling different projects, like a statistical analysis of avo
 
 If you've tried to share your R code with someone who couldn't run it because they didn't have their directories set up like yours, then you'll love projects. They allow other people to run your code without getting tangled up in missing file errors. It's the equivalent of sending someone a packed lunch with instructions instead of sending them to forage in your fridge.
 
-In conclusion, using projects in RStudio is like having a personal assistant who's a pro at organizing, file managing, and ensuring you don't get your socks mixed up with your sandwiches. And trust me, in the bustling kitchen of R programming, you're going to want that!
+To sum up the upsides: using projects in RStudio is like having a personal assistant who's a pro at organizing, file managing, and ensuring you don't get your socks mixed up with your sandwiches. And trust me, in the bustling kitchen of R programming, you're going to want that!
 
 ## The cost of ignoring Rstudio's projects
 
-While coding in R can be a delightful and rewarding experience, there's a peculiar habit that seems to persist among some developers---a reluctance to embrace the wonders of Rproject. In this blog post, we shall explore the mishaps and frustrations that arise from ignoring Rproject, highlighting the importance of this indispensable tool. So buckle up, and let's embark on this humorous journey together!
+R coding is a delightful and rewarding experience, but there's a peculiar habit that persists among some developers: a reluctance to embrace the wonders of Rproject. Here are the mishaps and frustrations that come from ignoring it, and why the tool matters so much. Buckle up!
 
 ### 1. Absolute paths and why you should avoid using them
 
 #### If you don't know what absolute paths are
 
-Ah, absolute paths and relative paths, the dynamic duo of file navigation! Think of them as Batman and Robin, but with fewer capes and more directory drama.
+Ah, absolute paths and relative paths. Think of them as Batman and Robin, but with fewer capes and more directory drama.
 
 **Absolute paths** are like treasure maps that provide the exact coordinates to your desired file or directory. They start from the root of your computer.
 
@@ -109,11 +109,11 @@ Linux:
 '../'
 ```
 
-Now, here comes the thrilling part! Inside RStudio, imagine the `tab` key as a magical wand. When you're typing a file or directory name within quotation marks, tap that `tab` key, and behold! **A navigation bar appears**, offering you a smorgasbord of choices. So, unleash your inner explorer, play with the relative paths, and tap that `tab` key like a maestro.
+And the best part: inside RStudio, the `tab` key works like magic here. When you're typing a file or directory name within quotation marks, tap it and **a navigation bar appears** with your choices. Play with the relative paths and get in the habit of tapping that `tab` key.
 
 #### Back to the dramatic inconvenience of absolute paths
 
-Picture this: You've written a fantastic piece of code in R, filled with wit, charm, and impeccable logic. But there's a twist---your code contains an absolute file path. Now, when someone else attempts to run your code on their machine, it's as if you've sent them on a mystery tour, wandering through file directories to locate the missing pieces. Be careful! Using the `setwd()` function (and even worse, the ctrl+shift+H shortcut) doesn't solve the problem at all. You're still using absolute paths, which will have to be changed manually by your victim - sorry, I mean colleague! Avoid this problem by utilizing Rproject, which enables you to maintain relative paths and keeps everyone on the same page.
+Picture this: you've written a fantastic piece of R code. But there's a twist: your code contains an absolute file path. Now, when someone else attempts to run your code on their machine, it's as if you've sent them on a mystery tour, wandering through file directories to locate the missing pieces. Be careful! Using the `setwd()` function (and even worse, the ctrl+shift+H shortcut) doesn't solve the problem at all. You're still using absolute paths, which will have to be changed manually by your victim - sorry, I mean colleague! Avoid this problem by utilizing Rproject, which enables you to maintain relative paths and keeps everyone on the same page.
 
 ### 2. Mixed files
 
@@ -121,7 +121,7 @@ Imagine a symphony performance where each musician plays a different piece entir
 
 ### 3. Versioning woes
 
-Ah, the bane of every programmer's existence---versioning woes. Without Rproject, you enter the realm of time travel bugs, where code from a different era unexpectedly emerges. You find yourself debugging issues that were resolved ages ago, akin to encountering a T-Rex in a modern metropolis. With Rproject, version control systems like Git become your trusty time-traveling companions, allowing you to journey through the annals of code history with ease. Let's not forget [renv](https://rstudio.github.io/renv/articles/renv.html), but it will be the topic for another blog post!
+Ah, the bane of every programmer's existence: versioning woes. Without Rproject, you enter the realm of time travel bugs, where code from a different era unexpectedly emerges. You find yourself debugging issues that were resolved ages ago, akin to encountering a T-Rex in a modern metropolis. With Rproject, version control systems like Git become your trusty time-traveling companions, allowing you to journey through the annals of code history with ease. Let's not forget [renv](https://rstudio.github.io/renv/articles/renv.html), but it will be the topic for another blog post!
 
 ### 4. Size doesn't matter
 
@@ -156,11 +156,11 @@ Within your "Code" folder, it's time to create language-specific subfolders, eac
 
 ### Test and project - Yin and Yang
 
-Behold, the dynamic duo of the R folder---the "Test" and "Project" folders. These siblings play distinct roles in your coding journey, ensuring order and clarity.
+Now meet the two siblings of the R folder: the "Test" and "Project" folders. They play distinct roles in your coding journey, ensuring order and clarity.
 
 **The "Test" folder** is your haven for experimentation and ad-hoc code trials. When you're not working within a formal Rproject, this folder becomes your working directory. It's here that you can tinker, test, and push the boundaries of your R code without affecting your main projects. To make life easier, **let's make the "Test" folder your permanent default working directory in RStudio**.
 
-In RStudio, navigate to `Tools` -\> `Global Options` -\> `General` Look for the `Default working directory` and select `Browse...` next to it. Find and select your "Test" folder. Voila! RStudio will now use the "Test" folder as the default working directory whenever you're not working within an Rproject.
+In RStudio, navigate to `Tools` -\> `Global Options` -\> `General` Look for the `Default working directory` and select `Browse...` next to it. Find and select your "Test" folder. Done! RStudio will now use the "Test" folder as the default working directory whenever you're not working within an Rproject.
 
 On the other hand, **the "Project" folder** is where the work truly unfolds. When creating an Rproject in RStudio, it will generate a dedicated project folder with all the necessary files and configurations. You have the freedom to structure this folder as you please, organizing your code, data, documentation, and any additional resources. It's the ideal place to encapsulate the entirety of your project, ensuring that everything stays organized and coherent.
 
@@ -168,7 +168,7 @@ On the other hand, **the "Project" folder** is where the work truly unfolds. Whe
 
 Now, you may be wondering, "How do I create an Rproject in RStudio?"
 
-In RStudio, navigate to `File` -\> `New Project` -\> `New Directory` -\> `Empty Project` Choose the location of your Project folder within the "R" folder, provide a name for your project, and click `Create Project` Voila! RStudio conjures an Rproject, complete with an ".Rproj" file and a wondrous new world awaits.
+In RStudio, navigate to `File` -\> `New Project` -\> `New Directory` -\> `Empty Project` Choose the location of your Project folder within the "R" folder, provide a name for your project, and click `Create Project` RStudio creates an Rproject, complete with an ".Rproj" file, and a wondrous new world awaits.
 
 If you already have an existing folder, it is the same way. Click `New Project` in RStudio's `File` menu. Choose `Existing Directory` click `Create Project`. The project will take the folder name.
 
@@ -216,4 +216,4 @@ How to organize folders inside an Rproject? It's like cleaning your room, but wi
 
 ## Conclusion
 
-As R programming enthusiasts, we've ventured through its intricacies with Rproject, an essential tool that safeguards against absolute paths, file mix-ups, and versioning issues. All projects, large or small, merit organization and care. We've explored the allure of folder structures and Rproject creation, finding peace in structured coding by managing specific subfolders and enhancing the relationship between "Test" and "Project" folders. RStudio assists us in this journey, simplifying the creation of Rprojects, thus promoting productivity and precision. Fellow coders, let's advance with our folder structures as elegant as our code!
+And that's the tour! Rproject protects you from absolute paths, file mix-ups, and versioning issues, whether your project is large or small. All projects deserve a bit of organization and care. Set up your folder structure, keep the "Test" and "Project" folders apart, and let RStudio handle the working directory for you. Happy coding!
