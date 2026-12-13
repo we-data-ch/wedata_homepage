@@ -230,7 +230,7 @@ stars <- ifelse(stars == 100, "100+", stars)
 
 ### Render the Dashboard
 
-```{hmtl}
+```{html}
 #| eval: false
 <h1 style="text-align:center;margin-bottom:0.15em"> 🚀🚀🚀 GitHub Wrapped 2023 🚀🚀🚀 </h1>
 <span style="text-align:center">
