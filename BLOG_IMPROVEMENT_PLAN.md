@@ -30,10 +30,17 @@
 - [x] **4.2** Navbar "More" dropdown; Blog/Services/Contact top-level.
 - [x] **4.3 (bonus)** Added `repo-url` to `_quarto.yml` — fixes the "Repository links require repo-url" warning and enables working edit/issue buttons.
 
-## Known local-environment limitation (not a site bug)
+## Test session results (post-install of knitr/R/Python deps)
 
-- `blog/2024-02-11-r-and-python/index.qmd` is a knitr/R post; local R has no knitr, so it can't render on this machine. Its `_freeze` cache was partially restored. **CI renders it fine** (workflow installs renv deps). If it's still missing locally after a render, expect CI to produce it.
-- After pushing, verify on the live site: (a) an old URL like `/blog/CNN/` redirects via 404 map, (b) prev/next links appear at post bottom, (c) RSS at `/blog.xml`.
+- **knitr, rmarkdown, tidyverse, plotly, arrow, reticulate installed** into renv lib + user lib.
+- Local python venv recreated (`renv-python-3.12`, built from uv's cpython 3.12.13 — the old one pointed to a missing base interpreter from another machine). Posts referencing it updated.
+- `blog/2024-02-11-r-and-python` renders locally now (plotly figures + tables in output).
+- **Major bug found & fixed during testing:** all 34 posts had a UTF-8 BOM before the YAML delimiter → Quarto's metadata parser silently failed → page `<title>` was "index", no per-post OG tags. Stripped all BOMs.
+- Added missing `title:` to 3 posts that never had one (polyglot-programmer, how-to-finally-learn..., my-problem-with-python).
+- Enabled `open-graph: true` + `twitter-card: summary_large_image` at site level.
+- **Final test status: all 34 post pages clean** — proper titles, og:image, footer CTA, prev/next script, TOC. Feed: 20 items. Listing: 35 items. Redirect map: 4/4 tested mappings OK.
+- Known local quirk (cosmetic, non-blocking): `Could not find platform independent libraries <prefix>` warning from `C:\Python312` (broken partial Python install on this machine, unrelated to the site). The R-arrow↔pyarrow DLL clash only bites when mixing mismatched versions locally; CI's renv.lock env (arrow 14 + pyarrow 15) is self-consistent.
+- After pushing, verify on the live site: (a) an old URL like `/blog/CNN/` redirects via 404 map, (b) prev/next links appear at post bottom, (c) RSS at `/blog.xml`, (d) social card preview shows post image.
 
 ## Optional future polish
 
