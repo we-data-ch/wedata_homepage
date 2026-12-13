@@ -92,7 +92,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-execute','listing-format','listing-website','listing-engines','listing-language','listing-freeze','listing-title-block-banner','listing-title','listing-author','listing-date','listing-categories','listing-page-layout','listing-toc','listing-toc-location','listing-code-line-numbers','listing-code-copy','listing-df-print','listing-image','listing-editor_options','listing-description','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-tags','listing-slug',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-description','listing-path',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
       searchColumns: ["listing-project","listing-execute","listing-format","listing-website","listing-engines","listing-language","listing-freeze","listing-title-block-banner","listing-title","listing-author","listing-date","listing-categories","listing-page-layout","listing-toc","listing-toc-location","listing-code-line-numbers","listing-code-copy","listing-df-print","listing-image","listing-editor_options","listing-description","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-tags","listing-slug"],
@@ -502,26 +502,33 @@ window.Quarto = {
     <a class="nav-link" href="./services/index.html"> 
 <span class="menu-text"><i class="fa-solid fa-briefcase" aria-label="briefcase"></i> Services</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="https://we-data-ch.github.io/wedata-ultimate-r-exercises/"> 
-<span class="menu-text"><i class="fa-solid fa-book" aria-label="book"></i> Exercises</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-more" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">More</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-more">    
+        <li>
+    <a class="dropdown-item" href="https://we-data-ch.github.io/wedata-ultimate-r-exercises/">
+ <span class="dropdown-text"><i class="fa-solid fa-book" aria-label="book"></i> Exercises</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./team.html"> 
-<span class="menu-text"><i class="fa-solid fa-users" aria-label="users"></i> Team</span></a>
+        <li>
+    <a class="dropdown-item" href="./team.html">
+ <span class="dropdown-text"><i class="fa-solid fa-users" aria-label="users"></i> Team</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./projects.html"> 
-<span class="menu-text"><i class="fa-solid fa-code" aria-label="code"></i> Projects</span></a>
+        <li>
+    <a class="dropdown-item" href="./projects.html">
+ <span class="dropdown-text"><i class="fa-solid fa-code" aria-label="code"></i> Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./activities.html"> 
-<span class="menu-text"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Activities</span></a>
+        <li>
+    <a class="dropdown-item" href="./activities.html">
+ <span class="dropdown-text"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Activities</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text"><i class="fa-solid fa-address-card" aria-label="address-card"></i> About</span></a>
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text"><i class="fa-solid fa-address-card" aria-label="address-card"></i> About</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
 <span class="menu-text"><i class="fa-solid fa-paper-plane" aria-label="paper-plane"></i> Contact</span></a>
@@ -597,25 +604,27 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="blog">Blog</h3>
 <p>Latest from the blog</p>
 <div id="listing-listing-blog" class="quarto-listing quarto-listing-container-custom">
-<!-- attributes for item -->
-<!--  freeze,
-      title-block-banner,
-      title,
-      author,
-      date,
-      categories,
-      image,
-      path,
-      image-alt,
-      description,
-      filename,
-      file-modified,
-      reading-time,
-      sortableValues -->
-<h4 class="anchored">
+<p>
+</p><h5 class="mb-0 anchored">
 <a href="./blog/2026-05-hotpatchR_release/index.html">hotpatchR: surgical hotfixes for locked R containers</a>
-</h4>
+</h5>
 <p><small><i class="fa-solid fa-calendar" aria-label="calendar"></i> May 5, 2026</small></p>
+<p><br><span class="text-muted">hotpatchR: runtime namespace patching for legacy containers.</span></p>
+<p></p>
+<p>
+</p><h5 class="mb-0 anchored">
+<a href="./blog/2026-05-Help_me_help_you/index.html">Help me help you!</a>
+</h5>
+<p><small><i class="fa-solid fa-calendar" aria-label="calendar"></i> Apr 4, 2026</small></p>
+<p><br><span class="text-muted">How to ask for help effectively: writing good bug reports and reproducible examples.</span></p>
+<p></p>
+<p>
+</p><h5 class="mb-0 anchored">
+<a href="./blog/2025-12-02_TypR_release/index.html">TypR — A typed R for safer data science</a>
+</h5>
+<p><small><i class="fa-solid fa-calendar" aria-label="calendar"></i> Dec 2, 2025</small></p>
+<p><br><span class="text-muted">Announcing TypR, a typed version of R bringing type safety to data science workflows.</span></p>
+<p></p>
 <div class="listing-no-matching d-none">No matching items</div>
 <nav id="listing-blog-pagination" class="listing-pagination" aria-label="Page Navigation">
   <ul class="pagination"></ul>

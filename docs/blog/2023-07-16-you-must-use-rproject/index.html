@@ -142,7 +142,7 @@ gtag('config', 'G-ECFW8LLBS7', { 'anonymize_ip': true});
 <meta name="twitter:image" content="https://we-data.ch/blog/2023-07-16-you-must-use-rproject/cover.jpg">
 <meta name="twitter:creator" content="@munoztd0">
 <meta name="twitter:card" content="summary_large_image">
-</head><body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+</head><body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -478,26 +478,33 @@ gtag('config', 'G-ECFW8LLBS7', { 'anonymize_ip': true});
     <a class="nav-link" href="../../services/index.html"> 
 <span class="menu-text"><i class="fa-solid fa-briefcase" aria-label="briefcase"></i> Services</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="https://we-data-ch.github.io/wedata-ultimate-r-exercises/"> 
-<span class="menu-text"><i class="fa-solid fa-book" aria-label="book"></i> Exercises</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-more" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">More</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-more">    
+        <li>
+    <a class="dropdown-item" href="https://we-data-ch.github.io/wedata-ultimate-r-exercises/">
+ <span class="dropdown-text"><i class="fa-solid fa-book" aria-label="book"></i> Exercises</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../team.html"> 
-<span class="menu-text"><i class="fa-solid fa-users" aria-label="users"></i> Team</span></a>
+        <li>
+    <a class="dropdown-item" href="../../team.html">
+ <span class="dropdown-text"><i class="fa-solid fa-users" aria-label="users"></i> Team</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../projects.html"> 
-<span class="menu-text"><i class="fa-solid fa-code" aria-label="code"></i> Projects</span></a>
+        <li>
+    <a class="dropdown-item" href="../../projects.html">
+ <span class="dropdown-text"><i class="fa-solid fa-code" aria-label="code"></i> Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../activities.html"> 
-<span class="menu-text"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Activities</span></a>
+        <li>
+    <a class="dropdown-item" href="../../activities.html">
+ <span class="dropdown-text"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Activities</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../about.html"> 
-<span class="menu-text"><i class="fa-solid fa-address-card" aria-label="address-card"></i> About</span></a>
+        <li>
+    <a class="dropdown-item" href="../../about.html">
+ <span class="dropdown-text"><i class="fa-solid fa-address-card" aria-label="address-card"></i> About</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="../../contact.html"> 
 <span class="menu-text"><i class="fa-solid fa-paper-plane" aria-label="paper-plane"></i> Contact</span></a>
@@ -569,7 +576,39 @@ gtag('config', 'G-ECFW8LLBS7', { 'anonymize_ip': true});
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#lets-start-using-projects-right-now" id="toc-lets-start-using-projects-right-now" class="nav-link active" data-scroll-target="#lets-start-using-projects-right-now">Let’s start using projects right now!</a></li>
+  <li><a href="#what-are-projects-in-rstudio" id="toc-what-are-projects-in-rstudio" class="nav-link" data-scroll-target="#what-are-projects-in-rstudio">What are projects in RStudio?</a></li>
+  <li><a href="#why-should-you-use-them" id="toc-why-should-you-use-them" class="nav-link" data-scroll-target="#why-should-you-use-them">Why should you use them?</a>
+  <ul class="collapse">
+  <li><a href="#stay-organized" id="toc-stay-organized" class="nav-link" data-scroll-target="#stay-organized">1. Stay organized</a></li>
+  <li><a href="#maintain-your-working-directory" id="toc-maintain-your-working-directory" class="nav-link" data-scroll-target="#maintain-your-working-directory">2. Maintain your working directory</a></li>
+  <li><a href="#work-on-multiple-projects" id="toc-work-on-multiple-projects" class="nav-link" data-scroll-target="#work-on-multiple-projects">3. Work on multiple projects</a></li>
+  <li><a href="#share-and-collaborate" id="toc-share-and-collaborate" class="nav-link" data-scroll-target="#share-and-collaborate">4. Share and collaborate</a></li>
+  </ul></li>
+  <li><a href="#the-cost-of-ignoring-rstudios-projects" id="toc-the-cost-of-ignoring-rstudios-projects" class="nav-link" data-scroll-target="#the-cost-of-ignoring-rstudios-projects">The cost of ignoring Rstudio’s projects</a>
+  <ul class="collapse">
+  <li><a href="#absolute-paths-and-why-you-should-avoid-using-them" id="toc-absolute-paths-and-why-you-should-avoid-using-them" class="nav-link" data-scroll-target="#absolute-paths-and-why-you-should-avoid-using-them">1. Absolute paths and why you should avoid using them</a></li>
+  <li><a href="#mixed-files" id="toc-mixed-files" class="nav-link" data-scroll-target="#mixed-files">2. Mixed files</a></li>
+  <li><a href="#versioning-woes" id="toc-versioning-woes" class="nav-link" data-scroll-target="#versioning-woes">3. Versioning woes</a></li>
+  <li><a href="#size-doesnt-matter" id="toc-size-doesnt-matter" class="nav-link" data-scroll-target="#size-doesnt-matter">4. Size doesn’t matter</a></li>
+  </ul></li>
+  <li><a href="#organize-your-folder-structure" id="toc-organize-your-folder-structure" class="nav-link" data-scroll-target="#organize-your-folder-structure">Organize your folder structure</a>
+  <ul class="collapse">
+  <li><a href="#the-code-folder" id="toc-the-code-folder" class="nav-link" data-scroll-target="#the-code-folder">The “Code” folder</a></li>
+  <li><a href="#language-specific-folders" id="toc-language-specific-folders" class="nav-link" data-scroll-target="#language-specific-folders">Language-specific folders</a></li>
+  <li><a href="#test-and-project---yin-and-yang" id="toc-test-and-project---yin-and-yang" class="nav-link" data-scroll-target="#test-and-project---yin-and-yang">Test and project - Yin and Yang</a></li>
+  <li><a href="#create-rstudios-rproject" id="toc-create-rstudios-rproject" class="nav-link" data-scroll-target="#create-rstudios-rproject">Create RStudio’s Rproject</a></li>
+  </ul></li>
+  <li><a href="#organize-your-folder-inside-a-rproject" id="toc-organize-your-folder-inside-a-rproject" class="nav-link" data-scroll-target="#organize-your-folder-inside-a-rproject">Organize your folder inside a Rproject</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">
 
@@ -759,6 +798,15 @@ gtag('config', 'G-ECFW8LLBS7', { 'anonymize_ip': true});
 </section>
 
 </main> <!-- /main -->
+<div class="blog-footer-cta">
+  <hr>
+  <p>
+    <strong>Enjoyed this post?</strong>
+    <a href="../../blog.html">Read more posts</a> ·
+    <a href="../../contact.html">Contact us</a> ·
+    <a href="https://github.com/we-data-ch" target="_blank" rel="noopener">Contribute on GitHub</a>
+  </p>
+</div>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

@@ -7,7 +7,8 @@ resources:
 listing: 
   - id: listing-blog
     contents: "blog/"
-    template: /ejs/most-recent-only.ejs
+    template: /ejs/latest-posts.ejs
+    fields: [title, date, description, path]
     sort: "date desc"
   # - id: listing-talks
     # contents: "talks/"

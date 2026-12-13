@@ -1,0 +1,9 @@
+<% for (const item of items.slice(0, 3)) { %>
+<p>
+  <h5 class="mb-0"><a href="<%- item.path %>"><%= item.title %></a></h5>
+  <small>{{< fa calendar >}} <%= item.date %></small>
+  <% if (item.description) { %>
+  <br><span class="text-muted"><%= item.description.slice(0, 140) %><%= item.description.length > 140 ? "..." : "" %></span>
+  <% } %>
+</p>
+<% } %>
