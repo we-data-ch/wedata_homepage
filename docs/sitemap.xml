@@ -1,87 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://we-data.ch/team.html</loc>
-    <lastmod>2026-09-08T16:24:27.356Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/training.html</loc>
-    <lastmod>2026-09-08T16:24:26.411Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/research.html</loc>
-    <lastmod>2026-09-08T16:24:26.398Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/index.html</loc>
-    <lastmod>2026-09-08T16:24:26.392Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/data-engineering.html</loc>
-    <lastmod>2026-09-08T16:24:26.380Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/community.html</loc>
-    <lastmod>2026-09-08T16:24:26.368Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/index.html</loc>
-    <lastmod>2026-12-13T15:38:36.666Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/BLOG_IMPROVEMENT_PLAN.html</loc>
-    <lastmod>2026-12-13T16:51:51.832Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2026-05-05-hotpatchr-release/index.html</loc>
-    <lastmod>2026-09-08T16:24:26.356Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2025-12-02-typr-release/index.html</loc>
+    <loc>https://we-data.ch/blog/2024-03-11-cnn/index.html</loc>
     <lastmod>2026-12-13T17:49:33.506Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2024-12-28-deploy-container/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2024-03-19-github-wrapped/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2024-03-03-podcast/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.502Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2024-01-07-my-problem-with-python/index.html</loc>
+    <loc>https://we-data.ch/blog/2024-01-07-how-to-finally-learn-to-code-in-7-easy-steps/index.html</loc>
     <lastmod>2026-12-13T17:51:48.197Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-12-17-two-minutes-rule/index.html</loc>
+    <loc>https://we-data.ch/blog/2023-12-17-posit-conference/index.html</loc>
     <lastmod>2026-12-13T17:49:33.502Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-12-17-polyglot-programmer/index.html</loc>
-    <lastmod>2026-12-13T17:51:48.197Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2023-07-16-you-must-use-rproject/index.html</loc>
+    <loc>https://we-data.ch/blog/2023-11-26-programming-exercise-websites/index.html</loc>
     <lastmod>2026-12-13T17:49:33.502Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-07-10-r-road-map/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
+    <loc>https://we-data.ch/blog/2023-07-16-contributing-to-project-on-github/index.html</loc>
+    <lastmod>2026-12-13T21:12:11.939Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-06-27-llm2/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
+    <loc>https://we-data.ch/blog/2023-07-10-coding-road-map/index.html</loc>
+    <lastmod>2026-12-13T21:12:25.658Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-06-25-echarts4r/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2023-04-04-deploy-your-r-code/index.html</loc>
+    <loc>https://we-data.ch/blog/2023-05-13-r-lunches/index.html</loc>
     <lastmod>2026-12-13T17:49:33.490Z</lastmod>
   </url>
   <url>
@@ -105,8 +49,64 @@
     <lastmod>2026-12-13T17:49:33.490Z</lastmod>
   </url>
   <url>
+    <loc>https://we-data.ch/services/viz.html</loc>
+    <lastmod>2026-09-08T16:24:27.356Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/security.html</loc>
+    <lastmod>2026-09-08T16:24:26.405Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/innovation.html</loc>
+    <lastmod>2026-09-08T16:24:26.392Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/engineering.html</loc>
+    <lastmod>2026-09-08T16:24:26.386Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/contact.html</loc>
+    <lastmod>2026-09-08T16:24:26.374Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/projects.html</loc>
+    <lastmod>2026-09-08T16:30:03.564Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/contact.html</loc>
+    <lastmod>2024-07-24T17:44:05.916Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2026-04-04-help-me-help-you/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2025-03-08-podcast-ia2025/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2024-08-09-biodiversity/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2024-03-03-podcast/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.502Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2023-06-27-llm2/index.html</loc>
+    <lastmod>2026-12-13T20:36:46.261Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2023-04-04-deploy-your-r-code/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
+  </url>
+  <url>
     <loc>https://we-data.ch/activities/youtube.html</loc>
     <lastmod>2025-09-30T10:22:52.572Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/activities.html</loc>
+    <lastmod>2025-09-30T13:49:24.836Z</lastmod>
   </url>
   <url>
     <loc>https://we-data.ch/about.html</loc>
@@ -117,8 +117,60 @@
     <lastmod>2025-09-30T13:53:53.935Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/activities.html</loc>
-    <lastmod>2025-09-30T13:49:24.836Z</lastmod>
+    <loc>https://we-data.ch/blog.html</loc>
+    <lastmod>2026-12-13T15:36:42.600Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2023-06-25-echarts4r/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2024-02-11-r-and-python/index.html</loc>
+    <lastmod>2026-12-13T20:36:46.261Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2024-03-19-github-wrapped/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2024-12-28-deploy-container/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2025-12-02-typr-release/index.html</loc>
+    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/blog/2026-05-05-hotpatchr-release/index.html</loc>
+    <lastmod>2026-09-08T16:24:26.356Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/index.html</loc>
+    <lastmod>2026-12-13T15:38:36.666Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/community.html</loc>
+    <lastmod>2026-09-08T16:24:26.368Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/data-engineering.html</loc>
+    <lastmod>2026-09-08T16:24:26.380Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/index.html</loc>
+    <lastmod>2026-09-08T16:24:26.392Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/research.html</loc>
+    <lastmod>2026-09-08T16:24:26.398Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/services/training.html</loc>
+    <lastmod>2026-09-08T16:24:26.411Z</lastmod>
+  </url>
+  <url>
+    <loc>https://we-data.ch/team.html</loc>
+    <lastmod>2026-09-08T16:24:27.356Z</lastmod>
   </url>
   <url>
     <loc>https://we-data.ch/blog/2022-07-01-data-viz-fundamentals/index.html</loc>
@@ -141,83 +193,27 @@
     <lastmod>2026-12-13T17:49:33.490Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-05-13-r-lunches/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
-  </url>
-  <url>
     <loc>https://we-data.ch/blog/2023-06-26-let-s-contribute/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
+    <lastmod>2026-12-13T21:12:31.124Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-07-10-coding-road-map/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.490Z</lastmod>
+    <loc>https://we-data.ch/blog/2023-07-10-r-road-map/index.html</loc>
+    <lastmod>2026-12-13T21:12:18.811Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-07-16-contributing-to-project-on-github/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.502Z</lastmod>
+    <loc>https://we-data.ch/blog/2023-07-16-you-must-use-rproject/index.html</loc>
+    <lastmod>2026-12-13T21:12:46.130Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2023-11-26-programming-exercise-websites/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.502Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2023-12-17-posit-conference/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.502Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2024-01-07-how-to-finally-learn-to-code-in-7-easy-steps/index.html</loc>
+    <loc>https://we-data.ch/blog/2023-12-17-polyglot-programmer/index.html</loc>
     <lastmod>2026-12-13T17:51:48.197Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2024-02-11-r-and-python/index.html</loc>
+    <loc>https://we-data.ch/blog/2023-12-17-two-minutes-rule/index.html</loc>
     <lastmod>2026-12-13T17:49:33.502Z</lastmod>
   </url>
   <url>
-    <loc>https://we-data.ch/blog/2024-03-11-cnn/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2024-08-09-biodiversity/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2025-03-08-podcast-ia2025/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog/2026-04-04-help-me-help-you/index.html</loc>
-    <lastmod>2026-12-13T17:49:33.506Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/blog.html</loc>
-    <lastmod>2026-12-13T15:36:42.600Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/contact.html</loc>
-    <lastmod>2024-07-24T17:44:05.916Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/projects.html</loc>
-    <lastmod>2026-09-08T16:30:03.564Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/contact.html</loc>
-    <lastmod>2026-09-08T16:24:26.374Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/engineering.html</loc>
-    <lastmod>2026-09-08T16:24:26.386Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/innovation.html</loc>
-    <lastmod>2026-09-08T16:24:26.392Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/security.html</loc>
-    <lastmod>2026-09-08T16:24:26.405Z</lastmod>
-  </url>
-  <url>
-    <loc>https://we-data.ch/services/viz.html</loc>
-    <lastmod>2026-09-08T16:24:27.356Z</lastmod>
+    <loc>https://we-data.ch/blog/2024-01-07-my-problem-with-python/index.html</loc>
+    <lastmod>2026-12-13T17:51:48.197Z</lastmod>
   </url>
 </urlset>

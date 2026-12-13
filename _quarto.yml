@@ -1,8 +1,17 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "*.ipynb"
+    - "!IDEAS/*"
+    - "!BLOG_IMPROVEMENT_PLAN.md"
+    - "!github-action-build-error.txt"
 execute:
   freeze: auto
+filters:
+  - scripts/geo.lua
 format:
   html:
     theme:
@@ -19,6 +28,7 @@ website:
     creator: "@munoztd0"
     card-style: summary_large_image
   site-url: https://we-data.ch/
+  llms-txt: true
   repo-url: https://github.com/we-data-ch/wedata_homepage
   repo-branch: main
   repo-actions: [edit, issue]

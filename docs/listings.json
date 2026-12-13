@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/blog.html",
     "items": [
       "/blog/2026-05-05-hotpatchr-release/index.html",
       "/blog/2026-04-04-help-me-help-you/index.html",
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "listing": "/blog.html",
+    "listing": "/index.html",
     "items": [
       "/blog/2026-05-05-hotpatchr-release/index.html",
       "/blog/2026-04-04-help-me-help-you/index.html",
