@@ -1,5 +1,6 @@
 certifi==2024.2.2
 charset-normalizer==3.3.2
+ipython==8.20.0
 ctranslate2==3.24.0
 filelock==3.13.1
 fsspec==2024.2.0
