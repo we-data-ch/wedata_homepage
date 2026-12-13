@@ -29,7 +29,7 @@ RStudio is not the only editor with projects. Visual Studio has them, Sublime Te
 
 **Note: stop making excuses**
 
-Listen up, fellow statisticians! Just because you're more into numbers than code doesn't mean you get a free pass on staying desorganized. When you're knee-deep in dissertations or buried under a pile of homework, you don't scatter your papers haphazardly around the room, do you? No way! You keep everything in one place, separated from the rest of the chaos. It's like having a binder for each subject and dividers for each assignment: clear, simple, and organized. projects are no different, my friends! They're like those fancy binders, but for your digital life. They corral all your code, data, and documentation into one neat little package, shielding it from the tumultuous whirlwind of your computer's file system.
+Listen up, fellow statisticians! Just because you're more into numbers than code doesn't mean you get a free pass on staying desorganized. When you're knee-deep in dissertations or buried under a pile of homework, you don't scatter your papers haphazardly around the room, do you? No way! You keep everything in one place, separated from the rest of the chaos. It's like having a binder for each subject and dividers for each assignment: clear, simple, and organized. projects are no different, my friends! They're like those fancy binders, but for your digital life. They corral all your code, data, and documentation into one neat little package, safe from the mess of your computer's file system.
 
 ## Why should you use them?
 
@@ -125,9 +125,9 @@ Ah, the bane of every programmer's existence: versioning woes. Without Rproject,
 
 ### 4. Size doesn't matter
 
-"But my project is tiny! I don't need Rproject," you protest. Well, dear reader, even the tiniest projects deserve some love and organization. Rproject is not solely for colossal undertakings but a best practice that can save you from future headaches. Plus, it's a delightful excuse to embark on an adventure, designing your own little universe within RStudio. Alternatively, you can always create a "Test" folder .
+"But my project is tiny! I don't need Rproject," you protest. Well, dear reader, even the tiniest projects deserve some love and organization. Rproject is not solely for colossal undertakings but a best practice that can save you from future headaches. Plus, it's a nice excuse to design your own little universe within RStudio. Alternatively, you can always create a "Test" folder .
 
-Now, we understand that sometimes you just want to run a quick test, free from the constraints of a formal project. Fear not, intrepid adventurer! You can alter the default path of RStudio and create a whimsical "Test" folder where you can safely experiment and play. It's a haven for all your quick tests and a sanctuary for spontaneous code escapades (see below in "Test and Project - Yin and Yang").
+Now, we understand that sometimes you just want to run a quick test, free from the constraints of a formal project. No problem! You can alter the default path of RStudio and create a "Test" folder where you can safely experiment and play. It's a haven for all your quick tests and a sanctuary for spontaneous code escapades (see below in "Test and Project - Yin and Yang").
 
 ## Organize your folder structure
 
