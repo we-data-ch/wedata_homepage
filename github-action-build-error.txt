@@ -1,0 +1,166 @@
+Run quarto-dev/quarto-actions/publish@v2
+  with:
+    target: gh-pages
+    GITHUB_EMAIL: quarto-github-actions-publish@example.com
+    GITHUB_USERNAME: Quarto GHA Workflow Runner
+    path: .
+    render: true
+  env:
+    BUNDLE_EXT: linux-amd64.deb
+    R_LIBS_USER: /home/runner/work/_temp/Library
+    TZ: UTC
+    _R_CHECK_SYSTEM_CLOCK_: FALSE
+    NOT_CRAN: true
+    RSPM: https://packagemanager.posit.co/cran/__linux__/jammy/latest
+    RENV_CONFIG_REPOS_OVERRIDE: https://packagemanager.posit.co/cran/__linux__/jammy/latest
+    RENV_PATHS_ROOT: /home/runner/work/_temp/renv
+    GITHUB_TOKEN: ***
+##[start-action display=Publish;id=__quarto-dev_quarto-actions_2.__run]
+Run git config --global user.email "quarto-github-actions-publish@example.com"
+  git config --global user.email "quarto-github-actions-publish@example.com"
+  git config --global user.name "Quarto GHA Workflow Runner"
+  # Propagate git credentials to worktrees (required for actions/checkout@v6)
+  # See: https://github.com/quarto-dev/quarto-actions/issues/133
+  if git config get includeIf.gitdir:"$(git rev-parse --path-format=absolute --git-dir)".path &>/dev/null; then
+    GIT_DIR=$(git rev-parse --path-format=absolute --git-dir)
+    CRED_PATH=$(git config get --path includeIf.gitdir:"${GIT_DIR}".path)
+    git config set --path includeIf.gitdir:"${GIT_DIR}/worktrees/*".path "${CRED_PATH}"  
+  fi
+  TARGET=""
+  if [ "$TARGET" == "" ]; then
+    TARGET="gh-pages"
+  fi
+  if [ "true" != "true" ]; then
+    quarto publish $TARGET . --no-render --no-browser
+  else
+    quarto publish $TARGET . --no-browser
+  fi
+  shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+  env:
+    BUNDLE_EXT: linux-amd64.deb
+    R_LIBS_USER: /home/runner/work/_temp/Library
+    TZ: UTC
+    _R_CHECK_SYSTEM_CLOCK_: FALSE
+    NOT_CRAN: true
+    RSPM: https://packagemanager.posit.co/cran/__linux__/jammy/latest
+    RENV_CONFIG_REPOS_OVERRIDE: https://packagemanager.posit.co/cran/__linux__/jammy/latest
+    RENV_PATHS_ROOT: /home/runner/work/_temp/renv
+    GITHUB_TOKEN: ***
+    QUARTO_PRINT_STACK: true
+    CONNECT_SERVER: 
+    CONNECT_API_KEY: 
+    NETLIFY_AUTH_TOKEN: 
+    QUARTO_PUB_AUTH_TOKEN: 
+From https://github.com/we-data-ch/wedata_homepage
+ * branch            gh-pages   -> FETCH_HEAD
+ * [new branch]      gh-pages   -> origin/gh-pages
+Rendering for publish:
+
+
+[ 1/56] index.qmd
+
+[ 2/56] activities/youtube.qmd
+
+[ 3/56] activities/books.qmd
+
+[ 4/56] activities.qmd
+
+[ 5/56] blog/2024-03-19-github-wrapped/index.qmd
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+Project requested Python version '3.11' but '3.10' is currently being used 
+
+
+processing file: index.qmd
+1/31                   
+2/31 [unnamed-chunk-1] 
+3/31                   
+4/31 [load_packages]   
+5/31                   
+6/31 [unnamed-chunk-3] 
+7/31                   
+8/31 [setup_data]      
+9/31                   
+10/31 [prep_data] 
+11/31                   
+12/31 [unnamed-chunk-6] 
+13/31                   
+14/31 [unnamed-chunk-7] 
+15/31                   
+16/31 [unnamed-chunk-8] 
+17/31                   
+18/31 [unnamed-chunk-9] 
+19/31                   
+20/31 [unnamed-chunk-10]
+21/31                   
+22/31 [unnamed-chunk-11]
+23/31                   
+24/31 [contrib-calendar]
+25/31                   
+26/31 [contrib-repos]   
+27/31                   
+28/31 [bar-wdays]       
+29/31                   
+30/31 [bar-month]       
+31/31                   
+output file: index.knit.md
+
+Warning messages:
+1: In get_engine(options$engine) :
+  Unknown language engine 'yaml' (must be registered via knit_engines$set()).
+2: In get_engine(options$engine) :
+  Unknown language engine 'hmtl' (must be registered via knit_engines$set()).
+
+[ 6/56] blog/2024-03-11-cnn/index.md
+
+[ 7/56] blog/2022-09-01-code-hygiene/index.md
+
+[ 8/56] blog/2026-05-05-hotpatchr-release/index.qmd
+
+[ 9/56] blog/2023-07-16-you-must-use-rproject/index.md
+
+[10/56] blog/2022-08-01-terminal-basic/index.md
+
+[11/56] blog/2023-05-13-r-lunches/index.md
+
+[12/56] blog/2022-12-01-true-ignorant/index.md
+
+[13/56] blog/2022-06-01-r-basics/index.md
+
+[14/56] blog/2024-03-03-podcast/index.qmd
+
+[15/56] blog/2024-02-11-r-and-python/index.qmd
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+Project requested Python version '3.11' but '3.10' is currently being used 
+
+
+processing file: index.qmd
+1/47                   
+2/47 [setup python]  
+
+Quitting from lines 19-24 [setup python] (index.qmd)
+Error in `reticulate::use_virtualenv()`:
+! Directory /home/runner/work/wedata_homepage/wedata_homepage/renv/python/virtualenvs/renv-python-3.12 is not a Python virtualenv
+Backtrace:
+ 1. reticulate::use_virtualenv(paste0(path, "/renv/python/virtualenvs/renv-python-3.12"))
+Execution halted
+Warning message:
+Project requested Python version '3.11' but '3.10' is currently being used 
+
+Unable to locate an installed version of R.
+Install R from https://cloud.r-project.org/
+
+ERROR: Error
+    at renderFiles (file:///opt/quarto/bin/quarto.js:86653:30)
+    at async renderProject (file:///opt/quarto/bin/quarto.js:86794:25)
+    at async renderForPublish (file:///opt/quarto/bin/quarto.js:121183:33)
+    at async renderForPublish (file:///opt/quarto/bin/quarto.js:109082:24)
+    at async Object.publish4 [as publish] (file:///opt/quarto/bin/quarto.js:120452:26)
+    at async publishSite (file:///opt/quarto/bin/quarto.js:121220:38)
+    at async publish5 (file:///opt/quarto/bin/quarto.js:121438:61)
+    at async doPublish (file:///opt/quarto/bin/quarto.js:121394:13)
+    at async publishAction (file:///opt/quarto/bin/quarto.js:121405:9)
+    at async Command.fn (file:///opt/quarto/bin/quarto.js:121382:9)
+Error: Process completed with exit code 1.
+##[end-action id=__quarto-dev_quarto-actions_2.__run;outcome=failure;conclusion=failure;duration_ms=17052]
