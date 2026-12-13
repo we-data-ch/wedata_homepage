@@ -14,11 +14,11 @@ image: give-and-take.jpg
 
 **Hello, esteemed statisticians and fellows of WeData!**
 
-I appreciate your dedication and knowledge, and now I offer an opportunity for you to share your wisdom with the world! If you're comfortable using R and RStudio, I believe that the process will be smooth, faster, and easier. This guide will walk you through the process of contributing to our group via blog posts. **Let's start this journey together!**
+I appreciate your dedication and knowledge, and now I offer an opportunity for you to share your wisdom with the world! If you're comfortable using R and RStudio, I believe that the process will be smooth, faster, and easier. This guide will walk you through the process of contributing to our group via blog posts. **Let's get started!**
 
 ### Prerequisites:
 
-Before I delve into the details, there are a couple of things you need:
+Before we get into the details, there are a couple of things you need:
 
 1.  **GitHub Account**: If you don't have one yet, simply visit [GitHub](https://github.com/) and register an account. Once you've done that, share your GitHub username with us, and I will add you to our group account. **Not familiar with GitHub?** No worries! Here's an [amazing video tutorial](https://www.youtube.com/watch?v=8Dd7KRpKeaE) that will guide you on how GitHub works including understanding repositories, commits, pushes, pulls, and fetch. It will also show you how to use GitHub Desktop **if you are allergic to terminals**,
 
@@ -64,7 +64,7 @@ This will open a dialogue where you can fill in details about your post like its
 
 #### Step 5: Edit the Document
 
-After the creation of the post, the corresponding file will open in the source editor. This is where your magic happens! Begin writing your blog post. Remember, our website supports markdown syntax, so you can easily format your text with headings, lists, links, etc.
+After the creation of the post, the corresponding file will open in the source editor. This is where you write your post. Begin writing! Remember, our website supports markdown syntax, so you can easily format your text with headings, lists, links, etc.
 
 ##### The YAML
 
@@ -140,4 +140,4 @@ git push
 
 **And voilà! You've just contributed to our website. Congratulations!**
 
-This might seem like a lot at first, but once you get the hang of it, the process becomes second nature. I look forward to your valuable contributions. Happy blogging!
+This might seem like a lot at first, but once you get the hang of it, the process becomes second nature. I look forward to your contributions. Happy blogging!
