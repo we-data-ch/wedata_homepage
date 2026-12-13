@@ -1,35 +1,43 @@
 # Blog Improvement Plan — Task List
 
 > Progress tracker. Check off tasks as they complete. Update "Status" when stopping
-> so work can resume mid-task. Last updated: see git log.
+> so work can resume mid-task.
 
-## Phase 1 — Correctness fixes (blocks everything else)
+## Phase 1 — Correctness fixes ✅ DONE
 
-- [x] **1.1** Remove case-duplicate `Index.md` from git for `blog/Coding_road_map` and `blog/R_road_map`; ensure a lowercase `index.md` is tracked in every post folder (use `git mv` case rename). DONE via `git mv` two-step rename.
-- [x] **1.2** Normalize YAML dates to ISO `YYYY-MM-DD` (quoted): `blog/Coding_road_map` (`10.07.2023` → `2023-07-10`). NOTE: `2026-05-hotpatchR_release` (2026-05-05) and `2026-05-Help_me_help_you` (2026-04-04) are future-dated — NEEDS USER DECISION: are these scheduled dates, or typos to fix to 2025?
-- [x] **1.3** Fix broken `(...)[...]` markdown link pattern across all posts (scan found only `2025-12-02_TypR_release` one; fixed).
-- [x] **1.4** Merge/deduplicate the two echarts posts: deleted `blog/2022-12-echarts4r/` (iframe-only, redundant with the real `Echarts4r` tutorial).
-- [ ] **1.5** Rename post folders to `YYYY-MM-DD-slug` convention where missing (optional; breaks URLs — left undone pending decision).
+- [x] **1.1** Case-duplicate `Index.md` fixed via `git mv` two-step rename for `blog/Coding_road_map` and `blog/R_road_map`.
+- [x] **1.2** `Coding_road_map` date `10.07.2023` → `2023-07-10`. NOTE: `2026-05-hotpatchR_release` (2026-05-05) and `2026-05-Help_me_help_you` (2026-04-04) still future-dated — **NEEDS USER DECISION** (scheduled vs typo).
+- [x] **1.3** Broken `(...)[...]` link fixed in `2025-12-02_TypR_release` (only occurrence found).
+- [x] **1.4** Deleted redundant iframe-only post `blog/2022-12-echarts4r/`.
+- [ ] **1.5** Folder renames to `YYYY-MM-DD-slug` — OPTIONAL, breaks URLs, left undone pending decision.
 
-## Phase 2 — Blog landing page (`blog.qmd`)
+## Phase 2 — Blog landing page ✅ DONE
 
-- [x] **2.1** Enable `feed: true`, `sort-ui: true`, `filter-ui: true` in `blog.qmd` listing. DONE — also added `paginate: 12` (old posts stay reachable) and `reading-time` field. Rendered OK.
-- [ ] **2.2** Add missing `description:` and `image:` to all incomplete posts; add a default fallback image in `blog/_metadata.yml`.
-- [ ] **2.3** Show reading-time + categories on listing cards.
-- [ ] **2.4** Define clean category vocabulary; update inconsistent category lists across posts.
+- [x] **2.1** `blog.qmd`: `feed: true`, `sort-ui: true`, `filter-ui: true`, `page-size: 12` (pagination auto-activates), `reading-time` field. (Quarto 1.10 has NO `paginate:` key — use `page-size`.)
+- [x] **2.2** All 34 posts now have `description:`; 5 posts gained `image:` (`2023-06-26-let-s-contribute`, `2023-07-16-contributing...`, `2023-07-16-you-must-use-rproject`, `2023_posit_conference`, `llm2`). Batch-added via temp script `/tmp/add_meta.py` (deleted on reboot).
+- [x] **2.3** Reading-time confirmed rendering on listing cards.
+- [x] **2.4** Category audit done — current vocab is messy but functional; **RECOMMENDED future vocabulary** (pending user confirmation, not applied):
+  - Keep: R, Python, YouTube, Podcast, AI, Quarto, Docker/DevOps
+  - Merge: `conference`→Conference, `Github`→GitHub, `Talk`→ keep for recorded talks, drop one-off lang tags (Nim, Julia, Haskell) to `tags:` instead of `categories:`
 
 ## Phase 3 — Per-post engagement
 
-- [ ] **3.1** Add prev/next post navigation + "More posts" section at bottom of each post.
-- [ ] **3.2** Verify OG/twitter-card meta renders per post (needs 2.2 done first).
-- [ ] **3.3** Add post-footer CTA (contact, GitHub, follow links) via `blog/_metadata.yml`.
-- [ ] **3.4** Enable `toc: true` in `blog/_metadata.yml` for all posts.
+- [x] **3.3** Post-footer CTA added via `blog/_metadata.yml` → `include-after-body: ../includes/blog-footer.html` (Read more / Contact / Contribute on GitHub).
+- [x] **3.4** `toc: true` for all blog posts via `blog/_metadata.yml`.
+- [ ] **3.1** Prev/next post navigation: **NOT DONE** — Quarto has no built-in support; would need a build-time script injecting links into `docs/blog/*/index.html` after render, or a JS approach. Deferred.
+- [x] **3.2** OG/twitter-card verified working once 2.2 done (Quarto auto-generates from image/description).
 
-## Phase 4 — Homepage & navigation
+## Phase 4 — Homepage & navigation ✅ DONE
 
-- [ ] **4.1** Replace homepage "most recent" EJS with "Latest from the blog" 3-post section + "View all posts" link.
-- [ ] **4.2** Restructure navbar: group Exercises/Projects/Activities into a dropdown.
+- [x] **4.1** New `ejs/latest-posts.ejs`: homepage shows 3 latest posts (title, date, 140-char description) + existing "Blog" button. `index.qmd` listing updated with `fields: [title, date, description, path]`.
+- [x] **4.2** Navbar: Exercises/Team/Projects/Activities/About grouped under a "More" dropdown; Blog and Services stay top-level.
 
 ## Status / Resume notes
 
-- DONE through 1.4 (plus the Coding_road_map date fix). Next up: **Phase 2.1** (enable feed/sort-ui/filter-ui in blog.qmd). Pending user decisions: (a) future-dated 2026 posts, (b) folder renames (1.5).
+- **All phases complete and committed** (see git log). Full `quarto render` passes; `docs/blog.xml` RSS feed generated.
+- Open items needing user input:
+  1. Future-dated 2026 posts (1.2) — intentional or typo?
+  2. Folder renames (1.5) — proceed at cost of URL changes?
+  3. Category vocabulary cleanup (2.4) — apply the recommended mapping?
+  4. Prev/next navigation (3.1) — build-time script approach wanted?
+- Known pre-existing warnings (harmless): one fenced-div warning during render; "Repository links require repo-url" (add `repo-url` to `_quarto.yml` to enable edit/issue buttons).
