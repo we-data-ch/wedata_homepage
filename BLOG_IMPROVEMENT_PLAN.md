@@ -42,6 +42,13 @@
 - Known local quirk (cosmetic, non-blocking): `Could not find platform independent libraries <prefix>` warning from `C:\Python312` (broken partial Python install on this machine, unrelated to the site). The R-arrow↔pyarrow DLL clash only bites when mixing mismatched versions locally; CI's renv.lock env (arrow 14 + pyarrow 15) is self-consistent.
 - After pushing, verify on the live site: (a) an old URL like `/blog/CNN/` redirects via 404 map, (b) prev/next links appear at post bottom, (c) RSS at `/blog.xml`, (d) social card preview shows post image.
 
+## CI failure (post-push) — RESOLVED
+
+- **Error:** `reticulate::use_virtualenv(): Directory .../renv-python-3.12 is not a Python virtualenv` in the GH Actions build.
+- **Root cause:** the Python venv is NOT committed to the repo — CI creates it fresh from `renv.lock` (which specifies `renv-python-3.11`, Python 3.11.4). The earlier local fix had renamed the folder to `renv-python-3.12` and updated both posts to point at it, so CI never had that directory.
+- **Fix:** restored the lockfile's name — venv folder renamed back to `renv-python-3.11`, both posts (`llm2`, `r-and-python`) updated to match, `renv.lock` untouched. CI env (arrow 14 + pyarrow 15, self-consistent) renders the knitr post fine, as it historically did.
+- Note for future local sessions: keep the venv folder name in sync with `renv.lock`'s `Python.Name`. When rendering locally, use `RETICULATE_PYTHON=<venv>/Scripts/python.exe`; local DLL clashes (R arrow vs pyarrow) don't affect CI.
+
 ## Optional future polish
 
 - Add `open-graph` site-level default image in `_quarto.yml`.
