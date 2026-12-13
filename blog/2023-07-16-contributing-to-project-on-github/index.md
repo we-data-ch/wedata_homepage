@@ -23,11 +23,11 @@ function googleTranslateElementInit() {
 
 # Introduction
 
-Welcome to the magical world of GitHub, where every coder, regardless of their skill level, has the power to contribute. Today, we'll guide you on an intriguing journey of understanding how to contribute to GitHub projects. You'll learn the value of even the smallest contribution, how to contribute to R packages, and importantly, a special approach for beginners through the realm of documentation. So whether you're a seasoned coder or a beginner, this guide is for you!
+Welcome to GitHub, where every coder, whatever their level, can contribute. In this guide you'll learn why even the smallest contribution counts, how to contribute to R packages, and a beginner-friendly way in: documentation.
 
 # The importance of GitHub Contributions: Small Steps to Great Impact
 
-Hello all you code wizards, hobbyist programmers, and script sorcerers out there! Ready to embark on a fun-filled, whimsical journey in the wonderful world of GitHub? Great, because we're going to take you on a whirlwind tour of how you can contribute to a GitHub project, regardless of your preferred programming language.
+Hello code wizards, hobbyist programmers, and script sorcerers! Ready for a quick tour of how to contribute to a GitHub project, whatever your preferred language?
 
 Nope, we're not expecting you to turn lead into gold or rewrite the laws of physics. We're here to celebrate the importance of the small contributions, those tiny little changes that might not seem like much but collectively make a ginormous difference.
 
@@ -57,9 +57,9 @@ If you have the basic of Git and GitHub, let's get started. Here's the nitty-gri
 
 1.  **Choose your Quest**: Find a project that piques your interest. It could be anything, from a complex machine learning library to a simple script that automates meme generation (because who doesn't love memes?). Keep in mind to chose projects that goes into your interest and that can bring you joy and wisdom. Even if the project seems chalenging and you think you don't have the level, just ask the owner of the project what you can bring to it at your level. Even doing the documentation is a good way to start (See bellow in ==complet here==). Sometimes owner of project write themselve what are the things to take care of and openly ask for help in specific area (or in the whole project).
 
-2.  **Fork it**: Fork the repository to your account. Think of it as creating your own magic clone of the project where you can tinker without disturbing the original.
+2.  **Fork it**: Fork the repository to your account. Think of it as creating your own copy of the project where you can tinker without disturbing the original.
 
-3.  **Clone it**: Clone the forked repository onto your local machine. Basically, it's like summoning your cloned project from the cloud onto your computer.
+3.  **Clone it**: Clone the forked repository onto your local machine. Basically, you download your copy from the cloud onto your computer.
 
 4.  **Create a Branch**: It's always a good practice to create a new branch for your changes. Consider this as creating a parallel universe where your changes won't affect the main storyline.
 
@@ -93,7 +93,7 @@ If you're familiar with the R's universe, contributing to R packages can be a re
 
 ### Why Contribute to R Packages?
 
-R packages are the lifeblood of the R ecosystem, facilitating data analysis, visualization, and much more. When you contribute to R packages, you are helping to enhance the functionality, efficiency, and reliability of these packages.
+R packages carry most of the R ecosystem: data analysis, visualization, and much more. Contributing to one helps everyone who uses it.
 
 ### How to Contribute to R Packages?
 
@@ -101,7 +101,7 @@ The best ressource to learn how to create solid packages in R is the following b
 
 Here are some interesting steps to guide you through the process:
 
-1.  **Identify the Package**: First, identify the R package you want to contribute to. It could be a R package you use often or one you believe could benefit from your magical touch. For instance you could have noticed specific error or way to improve it in your taste that could please others.
+1.  **Identify the Package**: First, identify the R package you want to contribute to. It could be a R package you use often or one you believe could use your help. For instance you could have noticed specific error or way to improve it in your taste that could please others.
 
 2.  **Check the Package Guidelines**: Each R package usually has its own contribution guidelines. Take a moment to read these, as they often contain valuable information on the package's style and testing procedures. Remember, when in Rome, do as the Romans do.
 
@@ -123,7 +123,7 @@ Here are some interesting steps to guide you through the process:
 
 6.  **Branch Out**: As with other contributions, it's wise to create a new branch for your changes.
 
-7.  **Make Changes**: Sprinkle your magic dust. You can add features, fix bugs, improve documentation, or even enhance performance.
+7.  **Make Changes**: Now to work. You can add features, fix bugs, improve documentation, or even speed things up.
 
 8.  **Test Your Changes**: Testing is crucial. Use the `test()` function from the `devtools` package to run the package's test cases and ensure your changes don't break anything.
 
@@ -139,7 +139,7 @@ Here are some interesting steps to guide you through the process:
 
 10. **Commit, Push, and PR**: Once satisfied with your changes, commit them with a meaningful message, push to your forked repository, and open a PR against the original repository.
 
-R package development has its charms and challenges, but the joy of contributing and improving the package for the entire R community is undoubtedly enchanting.
+R package development has its ups and downs, but improving a package for the whole R community is a great feeling.
 
 # The 'Docu-mancer': Conquering GitHub with Documentation
 
@@ -147,7 +147,7 @@ Ladies and Gentlemen, let's gather 'round for a little heart-to-heart. We know s
 
 Hear us out - and prepare to drop your jaw in shock. You, my friends, can contribute something truly valuable: Documentation!
 
-Yes, documentation! The unsung hero of the coding world, the magic carpet that navigates through the mystical labyrinths of code, the enchanting tales that make sense of the cryptic world of programming. You're going to be the 'Docu-mancer', the sorcerer of words in a realm of code.
+Yes, documentation! The unsung hero of the coding world, the map that guides you through a codebase, the stories that make sense of it all. You're going to be the 'Docu-mancer', the master of words in a realm of code.
 
 ### Why Documentation?
 
@@ -155,7 +155,7 @@ Firstly, don't let the term 'documentation' scare you. It isn't as much about wr
 
 And why is documentation so important?
 
-1.  **The coders salvation**: You know that moment when you find an amazing GitHub project but there's no instruction manual? It's like finding a magical spellbook in an ancient language! That's where documentation comes in - it's the Google Translate for code!
+1.  **The coders salvation**: You know that moment when you find an amazing GitHub project but there's no instruction manual? It's like finding a spellbook in an ancient language! That's where documentation comes in: it's the Google Translate for code.
 
 2.  **Helps Maintain Focus**: Let's be honest, writing documentation can be a chore for many developers, especially when they're elbow-deep in writing code. Having someone to handle documentation can free them to focus on their primary task.
 
@@ -173,7 +173,7 @@ And why is documentation so important?
 
 ### Best Practices for Documenting
 
-As you ascend on your journey to becoming a master of documentation, here are a few best practices to help you along the way:
+As you get better at documenting, here are a few best practices to help you along the way:
 
 1.  **Keep it Simple**: Your main audience is other programmers who might not be familiar with the project. Keep your language simple and clear.
 
@@ -185,12 +185,12 @@ As you ascend on your journey to becoming a master of documentation, here are a 
 
 Remember, documentation is not about knowing everything, it's about learning and sharing knowledge.
 
-As you embark on your journey, always remember the Docu-mancer's mantra: "I read, I understand, I document, therefore I am!"
+As you get started, always remember the Docu-mancer's mantra: "I read, I understand, I document, therefore I am!"
 
 # Conclusion
 
-And there you have it! Now you know how to make your mark in the open-source universe. You've seen how everyone, from the most experienced programmer to the freshest newbie, can contribute in their own way. Remember, countless amazing projects are out there, waiting for your magical touch, your bug fixes, your fresh ideas, or your clarifying documentation.
+And there you have it! Now you know how to make your mark in open source. Everyone, from the most experienced programmer to the freshest newbie, can contribute in their own way. Countless amazing projects are out there, waiting for your bug fixes, your fresh ideas, or your clarifying documentation.
 
-Indeed, some of the most brilliant projects on GitHub might still be hiding in the shadows, cloaked by obscure or missing documentation. So never underestimate the impact of documenting. As a 'Docu-mancer', you're not just an interpreter but a light-bearer, bringing clarity and understanding to other developers and users.
+Some of the most brilliant projects on GitHub are still hidden behind obscure or missing documentation. So never underestimate documenting: as a 'Docu-mancer', you bring clarity and understanding to other developers and users.
 
 And if after all this article you still think you're not ready for contributions, you can always do something simple: take note! Keep track of everything you've just read and save it somewhere, it might come in handy. Make a list of projects you'd like to work on when you're more advanced. Note also that nothing prevents you from forking and cloning a project. As long as you don't make a 'Pull Request', all the experimentation you do will remain on your computer, hidden from view.
