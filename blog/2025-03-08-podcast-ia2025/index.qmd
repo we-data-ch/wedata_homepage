@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2025-03-08"
 title: "We Data, do you?: Discussing AI in 2025 🎧"
 categories:

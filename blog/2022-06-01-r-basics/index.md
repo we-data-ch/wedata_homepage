@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2022-06-01" 
 title: Learn R Basics
 categories:

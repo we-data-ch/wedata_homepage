@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2022-09-01" 
 title: Code Hygiene. Don't Laugh it off !
 categories:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The two-minute rule for busy coders/learners"
 author: "Vestin Hategekimana"
 categories: ["R", "Python"]

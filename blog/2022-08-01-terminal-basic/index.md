@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2022-08-01" 
 title: Learn Terminal Basics
 categories: ["Bash", "YouTube"]

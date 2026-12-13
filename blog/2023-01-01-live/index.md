@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2023-01-01" 
 title: We-Data Live on YouTube
 categories: ["YouTube"]

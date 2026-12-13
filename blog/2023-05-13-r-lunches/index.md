@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2023-05-13" 
 title: R Lunches in university of Geneva
 categories: ["R"]

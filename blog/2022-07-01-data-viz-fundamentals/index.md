@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2022-07-01"
 title: Data Viz Fundamentals with R
 categories:

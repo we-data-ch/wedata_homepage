@@ -1,9 +1,9 @@
-﻿---
+---
+title: "The polyglot programmer: why I use multiple languages"
 author: "Vestin Hategekimana"
 date: 2023-12-17
 categories: ["R", "Python"]
-tags: [Julia, Nim, JavaScript]
-tags: ["Learning"]
+tags: [Julia, Nim, JavaScript, Learning]
 image: image.jpg
 description: "Working across multiple programming languages: benefits, pitfalls and practical advice."
 ---

@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2024-03-11"
 title: "Look a doggo !: Computer Vision with Python"
 categories:

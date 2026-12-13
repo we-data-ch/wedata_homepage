@@ -1,4 +1,4 @@
-﻿---
+---
 title: "R and Python side-by-side for data wrangling"
 author: "David Munoz Tord"
 date: "2024-02-11"
@@ -20,7 +20,7 @@ description: "How to combine R and Python in a single workflow, including readin
 #| include: false
 library(reticulate)
 path <- here::here()
-reticulate::use_virtualenv(paste0(path, "/renv/python/virtualenvs/renv-python-3.11"))
+reticulate::use_virtualenv(paste0(path, "/renv/python/virtualenvs/renv-python-3.12"))
 ```
 
 ::: {.column-page-inset-right}

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Contributing to projects on GitHub
 author: Vestin Hategekimana
 date: '2023-07-16'

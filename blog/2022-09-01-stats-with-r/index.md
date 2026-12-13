@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2022-09-01" 
 title: Satistics with R
 categories: ["R", "YouTube"]

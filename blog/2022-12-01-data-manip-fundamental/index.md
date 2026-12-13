@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2022-12-01"
 title: Data Manipulation with R
 categories:

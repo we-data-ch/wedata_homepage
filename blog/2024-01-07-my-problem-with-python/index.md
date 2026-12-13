@@ -1,4 +1,5 @@
-﻿---
+---
+title: "My problem with Python"
 author: "Vestin Hategekimana"
 date: 2024-01-07
 categories: ["Python"]

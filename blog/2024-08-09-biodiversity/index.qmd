@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2024-08-09"
 title: "Biodiversity Bonanza: Crafting a Shiny Species Spotter!"
 categories:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "TypR — A typed R for safer data science"
 author: "David Munoz Tord"
 date: "2025-12-02"

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Help me help you!"
 author: "David Munoz Tord"
 date: 2026-04-04

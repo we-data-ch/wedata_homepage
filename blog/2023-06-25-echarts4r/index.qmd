@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Data Viz with Echarts4r"
 author: "David Munoz Tord"
 date: "2023-06-25"

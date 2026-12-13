@@ -1,4 +1,4 @@
-﻿---
+---
 date: "2023-12-17"
 author: "Vestin Hategekimana"
 title: "Exciting Insights from the 2023 Posit conference"

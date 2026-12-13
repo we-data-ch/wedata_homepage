@@ -1,4 +1,5 @@
-﻿---
+---
+title: "How to finally learn to code in 7 easy steps"
 author: "Vestin Hategekimana"
 date: 2024-01-07
 categories:
