@@ -17,6 +17,8 @@ website:
   twitter-card:
     creator: "@munoztd0"
   site-url: https://we-data.ch/
+  repo-url: https://github.com/we-data-ch/wedata_homepage
+  repo-branch: main
   repo-actions: [edit, issue]
   navbar:
     title: false

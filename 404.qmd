@@ -1,0 +1,52 @@
+---
+title: "Page not found"
+---
+
+<script>
+// Redirect map for renamed blog posts (old folder -> new folder)
+(function () {
+  var map = {
+    "2023-04-Deploy-your-R-code": "2023-04-04-deploy-your-r-code",
+    "2023_posit_conference": "2023-12-17-posit-conference",
+    "2024-02-11_R_and_Python": "2024-02-11-r-and-python",
+    "2024-24-12-Deploy-Container": "2024-12-28-deploy-container",
+    "2025-12-02_TypR_release": "2025-12-02-typr-release",
+    "2026-05-Help_me_help_you": "2026-04-04-help-me-help-you",
+    "2026-05-hotpatchR_release": "2026-05-05-hotpatchr-release",
+    "CNN": "2024-03-11-cnn",
+    "Code_Hygiene": "2022-09-01-code-hygiene",
+    "Coding_road_map": "2023-07-10-coding-road-map",
+    "Data_Viz_Fundamentals": "2022-07-01-data-viz-fundamentals",
+    "Data_explor_Fundamentals": "2022-10-01-data-explor-fundamentals",
+    "Data_manip_Fundamental": "2022-12-01-data-manip-fundamental",
+    "Echarts4r": "2023-06-25-echarts4r",
+    "How-to-finally-learn-to-code-in-7-easy-steps": "2024-01-07-how-to-finally-learn-to-code-in-7-easy-steps",
+    "Live": "2023-01-01-live",
+    "My-problem-with-python": "2024-01-07-my-problem-with-python",
+    "Polyglot_programmer": "2023-12-17-polyglot-programmer",
+    "Programming_exercise_websites": "2023-11-26-programming-exercise-websites",
+    "Python_Fundamentals": "2022-11-01-python-fundamentals",
+    "R-Lunches": "2023-05-13-r-lunches",
+    "R_basics": "2022-06-01-r-basics",
+    "R_road_map": "2023-07-10-r-road-map",
+    "Stats_With_R": "2022-09-01-stats-with-r",
+    "Terminal_Basic": "2022-08-01-terminal-basic",
+    "True_Ignorant": "2022-12-01-true-ignorant",
+    "Two_minutes_rule": "2023-12-17-two-minutes-rule",
+    "biodiveRsity": "2024-08-09-biodiversity",
+    "github_wrapped": "2024-03-19-github-wrapped",
+    "llm2": "2023-06-27-llm2",
+    "podcast": "2024-03-03-podcast",
+    "podcast-IA2025": "2025-03-08-podcast-ia2025",
+    "2022-12-echarts4r": "2023-06-25-echarts4r"
+  };
+  var path = window.location.pathname;
+  var m = path.match(/^\/blog\/([^\/]+)/);
+  if (m && map[m[1]]) {
+    window.location.replace("/blog/" + map[m[1]] + "/");
+    return;
+  }
+  var base = "/";
+  window.location.replace(base + "404.html");
+})();
+</script>

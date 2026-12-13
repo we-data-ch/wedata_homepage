@@ -5,17 +5,9 @@ author: Vestin Hategekimana
 categories:
   - R
   - Python
-  - C
-  - C++
-  - Nim
-  - Haskell
-  - OCaml
-  - JavaScript
-  - HTML/CSS
-  - SQL
-  - Lua
   - Computer Science
   - Interactive Exercises
+tags: [C, C++, Nim, Haskell, OCaml, JavaScript, HTML/CSS, SQL, Lua]
 image: Coding_study_robot.jpg
 description: "A curated tour of the best programming exercise and practice websites for data scientists."
 ---

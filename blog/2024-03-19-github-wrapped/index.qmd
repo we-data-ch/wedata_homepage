@@ -4,7 +4,7 @@ title: "🚀🚀 Github Wrapped 2023 🚀🚀"
 categories:
   - R
   - Quarto
-  - Github
+  - GitHub
   - Stats
 image: octo.jpg
 author: David Munoz Tord

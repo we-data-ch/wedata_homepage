@@ -1,7 +1,8 @@
 ﻿---
 author: "Vestin Hategekimana"
 date: 2023-12-17
-categories: ["R", "Python", "Julia", "Nim", "JavaScript"]
+categories: ["R", "Python"]
+tags: [Julia, Nim, JavaScript]
 tags: ["Learning"]
 image: image.jpg
 description: "Working across multiple programming languages: benefits, pitfalls and practical advice."

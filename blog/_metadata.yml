@@ -10,4 +10,6 @@ title-block-banner: true
 format:
   html:
     toc: true
-    include-after-body: "../includes/blog-footer.html"
+    include-after-body:
+      - "../includes/blog-footer.html"
+      - "../includes/blog-nav.html"

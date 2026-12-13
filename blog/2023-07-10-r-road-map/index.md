@@ -1,7 +1,7 @@
 ﻿---
 title: "R Road Map"
 author: "Vestin Hategekimana"
-date: "10.07.2023"
+date: "2023-07-10"
 image: https://sunnylib.com/wp-content/uploads/2020/04/r-language.jpg
 description: "A learning roadmap for R, from basics to advanced data science, mapped to our YouTube content."
 ---
