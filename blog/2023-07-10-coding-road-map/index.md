@@ -10,7 +10,7 @@ description: "A computer science roadmap from theoretical foundations to softwar
 
 **A Computer Science Roadmap: From Theory to Mastery**
 
-Hey there, future coding maestro! Venturing into the vast realm of computer science can seem intimidating. Fear not! This roadmap will guide you through theoretical foundations, essential languages, and core software engineering practices, all while encouraging you to explore further.
+Hey there, future coder! Computer science can seem intimidating at first. This roadmap covers theoretical foundations, essential languages, and core software engineering practices, and it leaves plenty of room to explore on your own.
 
 *Note: It's clearly an exaggeration to sum up all computer science learning in a single post. In reality, each part deserves its own roadmap. But for the moment we're content with this because of the structure of our channel.* When we get more content on our YouTube channel, we'll be making a lot of changes to this roadmap*. So, don't see this content as the entirety of what you need to learn, but simply as the beginning of a journey under construction!*
 
@@ -63,7 +63,7 @@ A versatile language with a gentle learning curve.
 
 -   **Advanced Python**: Object-oriented programming, list comprehensions, and modules.
 
--   **Python Ecosystem**: Libraries like `numpy`, `pandas`, and `flask` to supercharge your projects.
+-   **Python Ecosystem**: Libraries like `numpy`, `pandas`, and `flask` for your projects.
 
 ------------------------------------------------------------------------
 
@@ -98,7 +98,7 @@ Simplicity and efficiency in one package.
 
 -   **`Go` Essentials**: Learn the straightforward syntax, Goroutines, and channels.
 
--   **Web with `Go`**: Build robust web applications using `Go`'s standard library.
+-   **Web with `Go`**: Build web applications using `Go`'s standard library.
 
 ------------------------------------------------------------------------
 
@@ -148,7 +148,7 @@ Beyond coding, there's the art of building software.
 
 ### **10. Vim**
 
-The quintessential text editor.
+A classic text editor, still everywhere.
 
 -   **Vim Basics**: Understand modes, basic navigation, and editing commands.
 
@@ -183,8 +183,8 @@ Never stop learning!
 
 ### **Final Words**
 
-Remember, the world of computer science is vast, and this roadmap is just the beginning. Trust in your ability to learn and grow. Every error, every compiled code, and every successfully deployed application is a step forward.
+The world of computer science is vast, and this roadmap is just the beginning. Every error you fix and every application you deploy is a step forward.
 
-Happy coding and may your journey through computer science be filled with wonder!
+Happy coding!
 
 ------------------------------------------------------------------------
