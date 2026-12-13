@@ -1,4 +1,4 @@
----
+﻿---
 title: You must use projects with RStudio!
 author: Vestin Hategekimana
 date: '2023-07-16'
@@ -7,6 +7,8 @@ categories:
   - R
 tags:
   - Good practices
+description: "Why using RStudio projects (.Rproj) keeps your R work reproducible, portable and organized."
+image: cover.jpg
 ---
 
 ![Rprojects](cover.jpg)

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Deploy Your R Code!"
 author: "David Munoz Tord"
 date: 2023-04-04
@@ -12,6 +12,7 @@ df-print: paged
 image: "https://the-webcoder.com/wp-content/webp-express/webp-images/uploads/2025/10/how-to-set-up-a-ci-cd-pipeline-using-github-actions-step-by-step-guide-1.png.webp"
 editor_options: 
   chunk_output_type: console
+description: "A step-by-step guide to deploying R code, from local scripts to production-ready applications."
 ---
 
 ::: {.iframe-container}

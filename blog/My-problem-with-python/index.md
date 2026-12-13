@@ -1,9 +1,10 @@
----
+﻿---
 author: "Vestin Hategekimana"
 date: 2024-01-07
 categories: ["Python"]
 tags: ["Learning"]
 image: image.webp
+description: "A perspective on the friction points of Python compared to R for data science work."
 ---
 
 # My problem with Python

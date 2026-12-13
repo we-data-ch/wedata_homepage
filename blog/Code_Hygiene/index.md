@@ -1,4 +1,4 @@
----
+﻿---
 date: "2022-09-01" 
 title: Code Hygiene. Don't Laugh it off !
 categories:
@@ -6,6 +6,7 @@ categories:
   - YouTube
 image: https://i3.ytimg.com/vi/YaT1ksk--xc/0.jpg
 author: Fabrice Hategekimana
+description: "Practical code hygiene habits for cleaner, more maintainable R and Python scripts."
 ---
 
 

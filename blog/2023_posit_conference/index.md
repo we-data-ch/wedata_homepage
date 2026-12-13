@@ -1,9 +1,10 @@
----
+﻿---
 date: "2023-12-17"
 author: "Vestin Hategekimana"
 title: "Exciting Insights from the 2023 Posit conference"
 categories: ["R", "Quarto", "webr", "conference"]
 image: image.png
+description: "Highlights and takeaways from the posit::conf (formerly RStudio) conference."
 ---
 
 # Exciting Insights from the 2023 Posit conference

@@ -1,9 +1,10 @@
----
+﻿---
 date: "2022-08-01" 
 title: Learn Terminal Basics
 categories: ["Bash", "YouTube"]
 image: https://i3.ytimg.com/vi/X3kObIzGH2s/0.jpg
 author: Fabrice Hategekimana
+description: "Command-line basics for data scientists: navigating files and running scripts from the terminal."
 ---
 
 

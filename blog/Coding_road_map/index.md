@@ -1,8 +1,9 @@
----
+﻿---
 title: "A Computer Science Roadmap"
 author: "Vestin Hategekimana"
 date: "2023-07-10"
 image: https://i3.ytimg.com/vi/SzJ46YA_RaA/0.jpg
+description: "A computer science roadmap from theoretical foundations to software engineering practice, mapped to our YouTube playlists."
 ---
 
 ------------------------------------------------------------------------

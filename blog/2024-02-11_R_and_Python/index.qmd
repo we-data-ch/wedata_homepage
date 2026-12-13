@@ -1,4 +1,4 @@
----
+﻿---
 title: "R and Python side-by-side for data wrangling"
 author: "David Munoz Tord"
 date: "2024-02-11"
@@ -12,6 +12,7 @@ df-print: paged
 image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaU1MQP7bh0D7BBUpYd3qE2SrBW9_6kq_7DAjdJ_zvSmppcYHi0zfV6TAnCUAeOLXHb60&usqp=CAU"
 editor_options: 
   chunk_output_type: console
+description: "How to combine R and Python in a single workflow, including reading parquet files across both languages."
 ---
 
 ```{r}

@@ -1,4 +1,4 @@
----
+﻿---
 date: "2024-08-09"
 title: "Biodiversity Bonanza: Crafting a Shiny Species Spotter!"
 categories:
@@ -10,6 +10,7 @@ categories:
   - GIS
 image: bio.webp
 author: David Munoz Tord
+description: "Presenting biodiveRsity, an R package for biodiversity analysis."
 ---
 
 ## 🌿 Welcome to the Forest of Data!

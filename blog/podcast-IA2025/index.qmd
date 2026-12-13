@@ -1,4 +1,4 @@
----
+﻿---
 date: "2025-03-08"
 title: "We Data, do you?: Discussing AI in 2025 🎧"
 categories:
@@ -8,6 +8,7 @@ categories:
   - Machine Learning
 image: podcast.png
 author: David Munoz Tord
+description: "A podcast episode on AI in 2025: trends, tools and what they mean for research."
 ---
 
 # Discussing AI in 2025: Hot Takes and Bold Predictions

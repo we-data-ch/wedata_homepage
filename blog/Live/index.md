@@ -1,9 +1,10 @@
----
+﻿---
 date: "2023-01-01" 
 title: We-Data Live on YouTube
 categories: ["YouTube"]
 image: https://i3.ytimg.com/vi/jfo1tuMHIMs/0.jpg
 author: David Munoz Tord, Fabrice Hategekimana and Vestin Hategekimana
+description: "Live coding sessions and events hosted by WeData."
 ---
 
 

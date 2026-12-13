@@ -1,4 +1,4 @@
----
+﻿---
 title: "Dockerizing a Shiny App: A Step Towards Seamless Deployments"
 author: "David Munoz Tord"
 date: "2024-12-28"
@@ -12,6 +12,7 @@ df-print: paged
 image: "./docker_docusaurus.jpg"
 editor_options: 
   chunk_output_type: console
+description: "Deploying R code in Docker containers: packaging your apps and models for reproducible deployment."
 ---
 
 ## What in the hell is he talking about?

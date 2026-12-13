@@ -1,4 +1,4 @@
----
+﻿---
 title: Contributing to projects on GitHub
 author: Vestin Hategekimana
 date: '2023-07-16'
@@ -8,6 +8,8 @@ categories:
   - R
 tags:
   - Good practices
+description: "How to contribute to open-source R projects on GitHub: workflow, etiquette and best practices."
+image: teamwork.jpg
 ---
 
 ```{=html}

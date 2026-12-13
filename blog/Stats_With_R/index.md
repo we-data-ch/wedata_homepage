@@ -1,9 +1,10 @@
----
+﻿---
 date: "2022-09-01" 
 title: Satistics with R
 categories: ["R", "YouTube"]
 image: https://i3.ytimg.com/vi/c4WkVrs1rKU/0.jpg
 author: Fabrice Hategekimana
+description: "Fundamentals of statistics using R: the fourth stop of our learning series."
 ---
 
 

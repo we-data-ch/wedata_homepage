@@ -1,4 +1,4 @@
----
+﻿---
 title: "TypR — A typed R for safer data science"
 author: "David Munoz Tord"
 date: "2025-12-02"
@@ -11,6 +11,7 @@ code-line-numbers: true
 code-copy: true
 df-print: paged
 image: "https://github.com/we-data-ch/typr/blob/main/src/TypR_logo.png?raw=true"
+description: "Announcing TypR, a typed version of R bringing type safety to data science workflows."
 ---
 
 🚀 Big News!

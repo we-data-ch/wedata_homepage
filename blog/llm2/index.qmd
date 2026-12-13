@@ -1,4 +1,4 @@
----
+﻿---
 title: "Your first chat bot with python!"
 author: "David Munoz Tord"
 date: "2023-06-27"
@@ -6,6 +6,8 @@ categories: ["Python", "AI"]
 tags: ["language models", "llm", "chatGPT"]
 editor_options: 
   chunk_output_type: console
+description: "A follow-up on large language models: what changed and how to use them in practice."
+image: ai.jpg
 ---
 
 

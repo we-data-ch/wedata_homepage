@@ -1,9 +1,10 @@
----
+﻿---
 date: "2023-05-13" 
 title: R Lunches in university of Geneva
 categories: ["R"]
 image: conf.jpg
 author: David Munoz Tord
+description: "The R-Lunches series: informal sessions where we explore R topics together."
 ---
 
 R lunches are multidisciplinary meetings on R at UniMail.

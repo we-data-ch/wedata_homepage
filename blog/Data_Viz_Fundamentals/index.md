@@ -1,4 +1,4 @@
----
+﻿---
 date: "2022-07-01"
 title: Data Viz Fundamentals with R
 categories:
@@ -6,6 +6,7 @@ categories:
   - Interactive Exercises
 image: homework.jpg
 author: David Munoz Tord
+description: "Fundamentals of data visualization in R with ggplot2: the first stop of our learning series."
 ---
 
 # Goal

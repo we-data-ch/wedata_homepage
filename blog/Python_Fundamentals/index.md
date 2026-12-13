@@ -1,9 +1,10 @@
----
+﻿---
 date: "2022-11-01" 
 title: Python Basics
 categories: ["Python", "YouTube"]
 image: https://i3.ytimg.com/vi/jRpefZJKANY/0.jpg
 author: Fabrice Hategekimana
+description: "Fundamentals of Python for data science: the first stop of our Python learning series."
 ---
 
 

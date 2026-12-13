@@ -1,4 +1,4 @@
----
+﻿---
 author: "Vestin Hategekimana"
 date: 2024-01-07
 categories:
@@ -6,6 +6,7 @@ categories:
   - Python
 tags: ["Learning"]
 image: image.png
+description: "A seven-step method to finally learn to code, built around habits, projects and consistency."
 ---
 
 # How to finally learn to code in 7 easy steps

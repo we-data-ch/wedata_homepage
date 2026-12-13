@@ -1,4 +1,4 @@
----
+﻿---
 date: "2024-03-11"
 title: "Look a doggo !: Computer Vision with Python"
 categories:
@@ -9,6 +9,7 @@ categories:
   - Computer Vision
 image: dog.jpg
 author: David Munoz Tord
+description: "Building a dog breed identification pipeline with convolutional neural networks in Python."
 ---
 
 # Algorithm for a Dog Identification App

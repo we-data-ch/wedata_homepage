@@ -1,4 +1,4 @@
----
+﻿---
 date: "2022-12-01" 
 title: What a tool! - An ignorant perspective
 categories:
@@ -6,6 +6,7 @@ categories:
   - YouTube
 image: https://i3.ytimg.com/vi/E9a5Lv0po-o/0.jpg
 author: Fabrice Hategekimana
+description: "On intellectual humility in data science: what we gain by admitting what we do not know."
 ---
 
 

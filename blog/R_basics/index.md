@@ -1,4 +1,4 @@
----
+﻿---
 date: "2022-06-01" 
 title: Learn R Basics
 categories:
@@ -6,6 +6,7 @@ categories:
   - YouTube
 image: https://i3.ytimg.com/vi/hWsmaR3Nh6w/0.jpg
 author: Fabrice Hategekimana
+description: "Getting started with R: installation, basic syntax and first steps for absolute beginners."
 ---
 
 

@@ -1,10 +1,11 @@
----
+﻿---
 title: "The two-minute rule for busy coders/learners"
 author: "Vestin Hategekimana"
 categories: ["R", "Python"]
 tags: ["Learning"]
 date: 2023-12-17
 image: image.png
+description: "Applying the two-minute rule to learning programming: small habits that beat motivation."
 ---
 
 # The two-minute rule for busy coders/learners

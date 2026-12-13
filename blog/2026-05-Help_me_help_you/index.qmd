@@ -1,4 +1,4 @@
----
+﻿---
 title: "Help me help you!"
 author: "David Munoz Tord"
 date: 2026-04-04
@@ -12,6 +12,7 @@ df-print: paged
 image: "https://miro.medium.com/v2/resize:fit:640/format:webp/1*18NcELbpzg7hqXn04GC9eA.jpeg"
 editor_options: 
   chunk_output_type: console
+description: "How to ask for help effectively: writing good bug reports and reproducible examples."
 ---
 
 ::: {.iframe-container}

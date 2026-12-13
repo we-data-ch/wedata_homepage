@@ -1,10 +1,11 @@
----
+﻿---
 title: "Data Viz with Echarts4r"
 author: "David Munoz Tord"
 date: "2023-06-25"
 categories: ["R"]
 tags: ["dataviz", "interactive plots", "echarts4r"]
 image: viz.png
+description: "Learn interactive data visualization in R with the echarts4r package, a wrapper of the ECharts JavaScript library."
 ---
 
 ```{r setup, include=FALSE}

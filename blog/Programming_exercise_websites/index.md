@@ -1,4 +1,4 @@
----
+﻿---
 date: "2023-11-26"
 title: Free programming exercice websites
 author: Vestin Hategekimana
@@ -17,6 +17,7 @@ categories:
   - Computer Science
   - Interactive Exercises
 image: Coding_study_robot.jpg
+description: "A curated tour of the best programming exercise and practice websites for data scientists."
 ---
 
 ## Summary table

@@ -1,4 +1,4 @@
----
+﻿---
 date: "2022-10-01"
 title: Data Exploration with R
 categories:
@@ -6,6 +6,7 @@ categories:
   - Interactive Exercises
 image: homework.jpg
 author: David Munoz Tord
+description: "Fundamentals of exploratory data analysis in R: the second stop of our learning series."
 ---
 
 
